@@ -14,9 +14,9 @@ Here are some ideas to get you started:
 -->
 
 
-### Hello there 👋🏻
+### Hi, I'm Wray 👋🏻
 
-Full-stack engineer. I like problems that don't obviously pay back, and software that quietly removes friction from the day. </br>
+Software engineer in the UK. I work on Java backends by day and build small AI and computer vision tools at weekends. I like problems that don't obviously pay off, and software that quietly takes friction out of the day.
 
 [`🎯 portfolio`](https://targets.wrayx.uk/)
 [`🔗 @wrayx`](https://linkedin.com/in/wrayx)
