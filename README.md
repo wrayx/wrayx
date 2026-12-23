@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 
 Software engineer in the UK. I work on Java backends by day and build small AI and computer vision tools at weekends. I like problems that don't obviously pay off, and software that quietly takes friction out of the day.
 
-[`🎯 portfolio`](https://targets.wrayx.uk/)
+[`🎯 portfolio`](https://wrayx.uk/)
 [`🔗 @wrayx`](https://linkedin.com/in/wrayx)
 [`🐦 @wrayqwq`](https://twitter.com/wrayqwq)
 [`📫 wrayqwq@gmail.com`](mailto:wrayqwq@gmail.com)
